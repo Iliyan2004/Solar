@@ -1,8 +1,3 @@
-# secrets
-.env
-.env.local
-**/.env
-**/.env.local
 # third-party / personal documents kept out of the public repo
 Thesis_Proposal_Samra_Saghir.pdf
 .vscode/
