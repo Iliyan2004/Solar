@@ -1,0 +1,39 @@
+{
+  "name": "solargeoai-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@deck.gl/core": "^9.1.12",
+    "@deck.gl/layers": "^9.1.12",
+    "@deck.gl/mapbox": "^9.1.12",
+    "@luma.gl/constants": "9.1.9",
+    "@luma.gl/core": "9.1.9",
+    "@luma.gl/engine": "9.1.9",
+    "@luma.gl/gltf": "9.1.9",
+    "@luma.gl/shadertools": "9.1.9",
+    "@luma.gl/webgl": "9.1.9",
+    "@types/suncalc": "^1.9.2",
+    "maplibre-gl": "^5.6.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "suncalc": "^1.9.0",
+    "terra-draw": "1.9.0",
+    "terra-draw-maplibre-gl-adapter": "1.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "jsdom": "25.0.1",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vitest": "2.1.8"
+  }
+}

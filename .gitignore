@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.local
+**/.env
+**/.env.local
+# third-party / personal documents kept out of the public repo
+Thesis_Proposal_Samra_Saghir.pdf
+.vscode/
+# build output, dependencies, caches, data (data lives in C:\sgai, outside the repo)
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.pyc
+*.log
+*.tsbuildinfo
+SolarGeoAI/data/
+SolarGeoAI/external/

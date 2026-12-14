@@ -1,0 +1,7 @@
+* text=auto
+*.pdf binary
+*.png binary
+*.jpg binary
+*.npy binary
+*.parquet binary
+*.ps1 text eol=crlf
